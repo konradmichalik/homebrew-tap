@@ -1,14 +1,14 @@
 cask "beacon" do
-  version "0.18.1,v0.18.1"
+  version "0.18.2,v0.18.2"
 
   on_arm do
     url "https://github.com/konradmichalik/beacon/releases/download/#{version.after_comma}/Beacon_#{version.before_comma}_aarch64.dmg"
-    sha256 "02ab8d11efb2cfc934c9fcfb4b260eeeb5420dde7915fc2ea9475a6fa5f95ba4"
+    sha256 "45552dd0e3d8d808a558a23f2effbe933738485a0c1dfe995a2a90bcee2aadde"
   end
 
   on_intel do
     url "https://github.com/konradmichalik/beacon/releases/download/#{version.after_comma}/Beacon_#{version.before_comma}_x64.dmg"
-    sha256 "7865ea9b18103900dd2b42ceb600fd572be7af9ee50383c267c0adc8ae344908"
+    sha256 "26390bb44b8381fcfd1570077b8c9e7939106db67c608db355d1079e36746061"
   end
 
   name "Beacon"
