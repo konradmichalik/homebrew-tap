@@ -43,6 +43,7 @@ brew install konradmichalik/tap/vitals
 | [`spark`](https://github.com/konradmichalik/spark) | Native macOS menu bar app that shows your Claude Code usage at a glance |
 | [`vitals-app`](https://github.com/konradmichalik/vitals) | Menubar app for local dev stack diagnostics |
 | [`nod`](https://github.com/konradmichalik/nod) | Knows which display you turn your head to, via AirPods or the camera |
+| [`ava`](https://github.com/konradmichalik/ava) | Turn videos into animated AVIF, WebP and GIF and compare their sizes (Apple Silicon) |
 
 ### devcap-app
 
@@ -106,4 +107,12 @@ brew install --cask konradmichalik/tap/vitals-app
 
 ```bash
 brew install --cask konradmichalik/tap/nod
+```
+
+### ava
+
+[![version](https://img.shields.io/endpoint?url=https%3A%2F%2Fkonradmichalik.github.io%2Fhomebrew-tap%2Fbadges%2Fava-version.json&style=flat-square&logo=homebrew)](https://github.com/konradmichalik/ava) [![downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fkonradmichalik.github.io%2Fhomebrew-tap%2Fbadges%2Fava-downloads.json&style=flat-square&logo=homebrew)](https://github.com/konradmichalik/ava)
+
+```bash
+brew install --cask konradmichalik/tap/ava
 ```
