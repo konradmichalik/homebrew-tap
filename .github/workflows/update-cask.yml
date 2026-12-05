@@ -292,6 +292,32 @@ jobs:
           RUBY
             sed -i "s/__VERSION__/${VERSION}/g; s/__TAG__/${TAG}/g; s/__SHA_ARM__/${SHA_ARM}/g; s/__SHA_INTEL__/${SHA_INTEL}/g" Casks/nod.rb
 
+          elif [ "$APP" = "ava" ]; then
+            cat > Casks/ava.rb <<'RUBY'
+          cask "ava" do
+            version "__VERSION__,__TAG__"
+            sha256 "__SHA_ARM__"
+
+            url "https://github.com/konradmichalik/ava/releases/download/#{version.csv.second}/Ava-aarch64-apple-darwin.dmg"
+            name "Ava"
+            desc "Turn videos into animated AVIF, WebP and GIF and compare their sizes"
+            homepage "https://github.com/konradmichalik/ava"
+
+            depends_on arch: :arm64
+            depends_on macos: :sequoia
+
+            app "Ava.app"
+
+            postflight do
+              system_command "/usr/bin/xattr",
+                             args: ["-cr", "#{appdir}/Ava.app"]
+            end
+
+            zap trash: "~/Library/Preferences/com.konradmichalik.ava.plist"
+          end
+          RUBY
+            sed -i "s/__VERSION__/${VERSION}/g; s/__TAG__/${TAG}/g; s/__SHA_ARM__/${SHA_ARM}/g" Casks/ava.rb
+
           else
             echo "Unknown app: ${APP}"
             exit 1
