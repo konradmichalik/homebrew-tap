@@ -1,14 +1,14 @@
 cask "prtgbar" do
-  version "2.2.0,v2.2.0"
+  version "2.2.1,v2.2.1"
 
   on_arm do
     url "https://github.com/konradmichalik/prtgbar/releases/download/#{version.after_comma}/PRTGBar-aarch64-apple-darwin.dmg"
-    sha256 "bd07d74be9eaa24df8cae4851c7644b5d8575a041c6986611858b8212891a22f"
+    sha256 "455339cbcd76a59f00fdd2c405c4ab29e6c681fec58009de0d27e6453030e484"
   end
 
   on_intel do
     url "https://github.com/konradmichalik/prtgbar/releases/download/#{version.after_comma}/PRTGBar-x86_64-apple-darwin.dmg"
-    sha256 "8c4f4a9820a3cc7f5664f74318b59212dccbd4c50ba405d0a673bcf27dd97ee4"
+    sha256 "f7296f4b4451faa89ab341aa166116c778662536457fa4f5a8aef65a4fba90fb"
   end
 
   name "PRTGBar"
