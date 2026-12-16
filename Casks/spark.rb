@@ -1,14 +1,14 @@
 cask "spark" do
-  version "0.20.0,v0.20.0"
+  version "0.21.0,v0.21.0"
 
   on_arm do
     url "https://github.com/konradmichalik/spark/releases/download/#{version.after_comma}/Spark-aarch64-apple-darwin.dmg"
-    sha256 "a6d90661848631f853e88840b1a15f74a54e709c56a8a0bf02f0673ec97e32d9"
+    sha256 "44728aacca081db8fbf32885ad6cecf292dc74f101c646452ab0eecc240cef16"
   end
 
   on_intel do
     url "https://github.com/konradmichalik/spark/releases/download/#{version.after_comma}/Spark-x86_64-apple-darwin.dmg"
-    sha256 "15a2eae3445e7747e5308e99989b64055b3bcf042ee089c8cd3a4fdaf78b6c84"
+    sha256 "7bada5c997565f32c6cf4a4efbca302badf1ded066d1c963a4412cd4bba1e717"
   end
 
   name "Spark"
