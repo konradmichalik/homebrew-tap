@@ -1,6 +1,6 @@
 cask "ava" do
-  version "0.1.1,v0.1.1"
-  sha256 "a4ed72cf35bee0194d5352c83f1de506a743781732ea3b853957c9d8242fc1ca"
+  version "0.2.0,v0.2.0"
+  sha256 "f611985d7bb25e01a413f290fd09e4768eee4fa316e9474560cabdc7edcd9c6f"
 
   url "https://github.com/konradmichalik/ava/releases/download/#{version.csv.second}/Ava-aarch64-apple-darwin.dmg"
   name "Ava"
